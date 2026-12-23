@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OMSI Livery-Editor: eigene Bus-Lackierungen für OMSI 2</title>
+<meta name="description" content="Kostenloses Windows-Programm, mit dem du eigene Lackierungen für deine Busse in OMSI 2 gestaltest. Die CTI-Datei entsteht automatisch.">
+<meta property="og:title" content="OMSI Livery-Editor">
+<meta property="og:description" content="Eigene Bus-Lackierungen für OMSI 2 gestalten.">
+<meta property="og:image" content="img/icon.png">
+<meta name="theme-color" content="#1d2227">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar" id="bar">
+  <a href="#top" class="brand"><img src="img/logo.svg" alt="" width="34" height="34"><span>OMSI Livery-Editor</span></a>
+  <button id="lang" type="button" lang="en">English</button>
+  <a class="btn" data-download href="download/OMSI-Livery-Editor.zip" data-en="Download">Herunterladen</a>
+</header>
+
+<main id="top">
+<section class="show" id="show">
+  <div class="stage" id="stage">
+    <div class="sun" aria-hidden="true"></div>
+    <svg class="road" id="road" aria-hidden="true"><path id="ground"/><path id="edge"/><path id="dash"/></svg>
+
+    <div class="intro" id="intro">
+      <img src="img/logo.svg" alt="" width="190" height="190">
+      <h1>OMSI Livery-Editor</h1>
+      <p data-en="Design your own bus liveries for OMSI 2.">Gestalte eigene Bus-Lackierungen für OMSI 2.</p>
+      <p class="hint" data-en="Scroll down, here comes a bus.">Scroll runter, da kommt ein Bus.</p>
+    </div>
+
+    <svg class="bus" id="bus" viewBox="0 0 1670 320" role="img" aria-label="Ein weißer Gelenkbus wird beim Scrollen lackiert" data-en-label="A white articulated bus gets painted as you scroll">
+      <defs>
+        <clipPath id="shellA"><path d="M8 60Q8 50 16 46L76 9Q82 5 92 5H616Q627 5 627 18V274H20Q10 274 10 262z"/></clipPath>
+        <clipPath id="shellB"><path d="M777 18Q777 5 790 5H1572Q1582 5 1592 11L1648 45Q1657 51 1658 62L1662 262Q1662 278 1648 278H777z"/></clipPath>
+        <mask id="brushed" maskUnits="userSpaceOnUse" x="0" y="0" width="1670" height="320"><path id="zig" fill="none" stroke="#fff" stroke-width="118" stroke-linecap="round" stroke-linejoin="round"/></mask>
+        <linearGradient id="beam"><stop offset="0" stop-color="#fff3c4" stop-opacity=".75"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></linearGradient>
+        <linearGradient id="roof" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+      </defs>
+      <g id="light" opacity="0"><path d="M1658 222L1910 176V330L1658 246z" fill="url(#beam)"/></g>
+      <g id="folds"><rect class="fold" x="622.0" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="630.3" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="638.6" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="646.9" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="655.2" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="663.5" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="671.8" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="680.1" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="688.4" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="696.7" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="705.0" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="713.3" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="721.6" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="729.9" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="738.2" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="746.5" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="754.8" y="40" width="9.4" height="236" fill="#8b9791"/><rect class="fold" x="763.1" y="44" width="9.4" height="228" fill="#59645f"/><rect class="fold" x="771.4" y="40" width="9.4" height="236" fill="#8b9791"/></g>
+      <g id="rear">
+        <ellipse cx="318" cy="300" rx="318" ry="7" fill="#000" opacity=".45"/>
+        <g clip-path="url(#shellA)">
+          <path d="M0 0H640V320H0z" fill="#eceff0"/>
+          <g mask="url(#brushed)"><path d="M0 0H640V320H0z" fill="#2874c4"/></g>
+          <path d="M0 5H640V48H0z" fill="url(#roof)"/><path d="M0 48H640V84H0z" fill="#3a4249"/><path d="M0 66H640V84H0z" fill="#2a3136"/>
+          <rect x="8" y="84" width="86" height="102" fill="#151c21"/><path d="M46.7 84h17.2l-30 102h-17.2z" fill="#fff" opacity=".07"/><rect x="226" y="84" width="178" height="102" fill="#151c21"/><path d="M306.1 84h35.6l-30 102h-35.6z" fill="#fff" opacity=".07"/><path d="M232 112h166" stroke="#3a464e" stroke-width="3"/><rect x="537" y="84" width="92" height="102" fill="#151c21"/><path d="M578.4 84h18.400000000000002l-30 102h-18.400000000000002z" fill="#fff" opacity=".07"/>
+          <path id="sweepA" d="M-20 246H650" fill="none" stroke="#ffb526" stroke-width="24"/><path id="thinA" d="M-20 266H650" fill="none" stroke="#fff" stroke-width="6"/>
+          <path d="M452 24l24 14M478 28h24l8 9h-24zM524 28h24l8 9h-24zM570 28h24l8 9h-24z" fill="#10202e" stroke="#10202e" stroke-width="1.5"/>
+          <path d="M92 188V274M600 188V274" stroke="#000" opacity=".18"/>
+        </g>
+        <rect x="94" y="80" width="132" height="197" fill="#30383d"/><rect x="99" y="88" width="58" height="180" rx="4" fill="#10161a"/><rect x="163" y="88" width="58" height="180" rx="4" fill="#10161a"/><path d="M106 100h44v66l-44 60zM170 100h44v66l-44 60z" fill="#3b4c57" opacity=".75"/><circle cx="151" cy="198" r="3.5" fill="#d9363b"/><rect x="404" y="80" width="133" height="197" fill="#30383d"/><rect x="409" y="88" width="58.5" height="180" rx="4" fill="#10161a"/><rect x="473.5" y="88" width="58.5" height="180" rx="4" fill="#10161a"/><path d="M416 100h44.5v66l-44.5 60zM480.5 100h44.5v66l-44.5 60z" fill="#3b4c57" opacity=".75"/><circle cx="461.5" cy="198" r="3.5" fill="#d9363b"/><path d="M246 278l15-66q4-15 20-17h52q14 0 22 13l25 70z" fill="#0f1417"/><rect x="8" y="196" width="7" height="40" rx="3" fill="#d9363b"/>
+        <g class="axle"></g>
+      </g>
+      <g id="front">
+        <ellipse cx="1218" cy="300" rx="440" ry="7" fill="#000" opacity=".45"/>
+        <g clip-path="url(#shellB)">
+          <path d="M770 0H1670V320H770z" fill="#eceff0"/>
+          <g mask="url(#brushed)"><path d="M770 0H1670V320H770z" fill="#2874c4"/></g>
+          <path d="M770 5H1670V48H770z" fill="url(#roof)"/><path d="M770 48H1670V84H770z" fill="#3a4249"/><path d="M770 66H1670V84H770z" fill="#2a3136"/>
+          <path d="M1070 5l34 20M1470 10l-48 38" stroke="#000" stroke-width="2" opacity=".3"/>
+          <rect x="777" y="84" width="184" height="102" fill="#151c21"/><path d="M859.8 84h36.800000000000004l-30 102h-36.800000000000004z" fill="#fff" opacity=".07"/><path d="M783 112h172" stroke="#3a464e" stroke-width="3"/><rect x="1094" y="84" width="210" height="102" fill="#151c21"/><path d="M1186.7 84h41.2l-30 102h-41.2z" fill="#fff" opacity=".07"/><path d="M1100 112h194" stroke="#3a464e" stroke-width="3"/><rect x="1303" y="84" width="206" height="102" fill="#151c21"/><path d="M1395.7 84h41.2l-30 102h-41.2z" fill="#fff" opacity=".07"/><path d="M1309 112h194" stroke="#3a464e" stroke-width="3"/><path d="M1505 84H1670V320H1505z" fill="#1c2327"/>
+          <path id="sweepB" d="M750 246H1080C1124 246 1138 222 1150 188L1194 56Q1201 36 1224 36H1680" fill="none" stroke="#ffb526" stroke-width="24"/>
+          <path id="thinB" d="M750 266H1090C1146 266 1158 230 1170 196L1208 84" fill="none" stroke="#fff" stroke-width="6"/>
+          <path d="M1212 188V278" stroke="#000" opacity=".18"/>
+        </g>
+        <rect x="961" y="80" width="133" height="197" fill="#30383d"/><rect x="966" y="88" width="58.5" height="180" rx="4" fill="#10161a"/><rect x="1030.5" y="88" width="58.5" height="180" rx="4" fill="#10161a"/><path d="M973 100h44.5v66l-44.5 60zM1037.5 100h44.5v66l-44.5 60z" fill="#3b4c57" opacity=".75"/><circle cx="1018.5" cy="198" r="3.5" fill="#d9363b"/><path d="M799 278l15-66q4-15 20-17h52q14 0 22 13l25 70z" fill="#0f1417"/><path d="M1353 278l15-66q4-15 20-17h52q14 0 22 13l25 70z" fill="#0f1417"/>
+        <rect x="1508" y="80" width="137" height="197" fill="#30383d"/><rect x="1514" y="88" width="60" height="180" rx="4" fill="#31444f"/><rect x="1580" y="88" width="60" height="180" rx="4" fill="#31444f"/>
+        <circle cx="1606" cy="138" r="13" fill="#e0b18f"/><path d="M1584 184q2-29 22-29t24 29v20h-46z" fill="#f1f4f5"/><path d="M1580 204h60v56q0 8-8 8h-52z" fill="#1b2529"/>
+        <rect x="1240" y="53" width="148" height="26" rx="3" fill="#0d1113"/><text id="sign" x="1314" y="72" text-anchor="middle" font-size="17" fill="#ff9d2e">Leerfahrt</text>
+        <g id="decal"><text x="1182" y="234" font-size="21" font-weight="700" fill="#fff" data-en="Your livery">Deine Lackierung</text></g>
+        <path d="M1640 60l22 6v34" fill="none" stroke="#0f1417" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="1654" y="94" width="14" height="42" rx="5" fill="#0f1417"/>
+        <rect x="1646" y="222" width="16" height="24" rx="6" fill="#fff8dc"/>
+        <g class="axle"></g>
+      </g>
+      <g id="stars" fill="#fff"><path d="M0-1L.26-.32 1 0 .26.32 0 1-.26.32-1 0-.26-.32z"/><path d="M0-1L.26-.32 1 0 .26.32 0 1-.26.32-1 0-.26-.32z"/><path d="M0-1L.26-.32 1 0 .26.32 0 1-.26.32-1 0-.26-.32z"/><path d="M0-1L.26-.32 1 0 .26.32 0 1-.26.32-1 0-.26-.32z"/></g>
+      <g id="cursor" fill="none"><circle r="59" stroke="#11171b" stroke-width="7"/><circle r="59" stroke="#fff" stroke-width="3"/></g>
+    </svg>
+
+    <div class="captions" id="captions">
+      <div><h2 data-en="Fresh from the factory, still white.">Frisch vom Werk, noch ganz weiß.</h2><p data-en="The app finds OMSI 2 and all your installed buses on its own.">Die App findet OMSI 2 und deine installierten Busse von allein.</p></div>
+      <div><h2 data-en="Put some color on it.">Jetzt kommt Farbe drauf.</h2><p data-en="Brush, fill, recolor: right on the bus's texture.">Pinsel, Füllen, Umfärben: direkt auf der Textur vom Bus.</p></div>
+      <div><h2 data-en="Pull a clean stripe.">Einen sauberen Streifen ziehen.</h2><p data-en="Rotate, mirror and skew shapes and patterns until they fit.">Formen und Muster drehen, spiegeln und neigen, bis es passt.</p></div>
+      <div><h2 data-en="Lettering and logos on top.">Schrift und Logos obendrauf.</h2><p data-en="Add your own images and cut out their background in one click.">Eigene Bilder einfügen und mit einem Klick freistellen.</p></div>
+      <div><h2 data-en="Done. Off to OMSI.">Fertig. Ab nach OMSI.</h2><p data-en="The app creates the CTI file for you.">Die CTI-Datei schreibt die App für dich.</p><a class="btn big" data-download href="download/OMSI-Livery-Editor.zip" data-en="Download for Windows">Für Windows herunterladen</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="editor wrap">
+  <h2 data-en="Everything in one window">Alles in einem Fenster</h2>
+  <p class="lead" data-en="Pick a texture on the left, paint in the middle, fine-tune on the right. The original always stays underneath, and you can undo every step.">Links wählst du die Textur, in der Mitte malst du, rechts stellst du fein ein. Das Original bleibt immer darunter erhalten, und jeden Schritt kannst du zurücknehmen.</p>
+  <img src="img/editor.webp" width="1424" height="861" loading="lazy" alt="Der Editor mit einer blauen Lackierung, gelben Streifen und einem Stern" data-en-alt="The editor with a blue livery, yellow stripes and a star">
+  <dl>
+    <div><dt data-en="Outside, inside, seats">Außen, innen, Sitze</dt><dd data-en="Design every texture the bus creator made swappable.">Gestalte jede Textur, die der Bus-Ersteller zum Tauschen freigegeben hat.</dd></div>
+    <div><dt data-en="Bus options">Bus-Optionen</dt><dd data-en="Choose known CTI options from a list. Whatever you leave alone stays normal.">Bekannte CTI-Optionen wählst du aus einer Liste. Was du nicht anfasst, bleibt normal.</dd></div>
+    <div><dt data-en="Layers">Ebenen</dt><dd data-en="Move, hide, lock and rename them, with shadows and transparency.">Verschieben, ausblenden, sperren und umbenennen, mit Schatten und Deckkraft.</dd></div>
+    <div><dt data-en="Six languages">Sechs Sprachen</dt><dd>Deutsch, English, Українська, Polski, Русский, Čeština</dd></div>
+  </dl>
+</section>
+
+<section class="wrap">
+  <h2 data-en="Create, share, add">Erstellen, teilen, einbauen</h2>
+  <div class="cards">
+    <article><img src="img/bus-blau.webp" alt="" loading="lazy"><div><h3 data-en="Create a livery">Lackierung erstellen</h3><p data-en="Pick a bus and redesign it.">Bus wählen und neu gestalten.</p></div></article>
+    <article><img src="img/bus-gelb.webp" alt="" loading="lazy"><div><h3 data-en="Import">Importieren</h3><p data-en="Add a ZIP from friends straight to OMSI.">Eine ZIP von Freunden direkt in OMSI einbauen.</p></div></article>
+    <article><img src="img/bus-grau.webp" alt="" loading="lazy"><div><h3 data-en="Export">Exportieren</h3><p data-en="Send your livery as a ZIP with instructions.">Deine Lackierung als ZIP mit Anleitung verschicken.</p></div></article>
+  </div>
+</section>
+
+<section class="get wrap" id="download">
+  <div>
+    <h2 data-en="Get the editor">Hol dir den Editor</h2>
+    <p class="lead" data-en="For Windows (64-bit). You need OMSI 2 and buses with swappable textures.">Für Windows (64 Bit). Du brauchst OMSI 2 und Busse mit austauschbaren Texturen.</p>
+    <a class="btn big" data-download href="download/OMSI-Livery-Editor.zip" data-en="Download for Windows">Für Windows herunterladen</a>
+    <p class="small" data-en="ZIP file, about 160 MB">ZIP-Datei, rund 160 MB</p>
+  </div>
+  <ol>
+    <li data-en="Unpack the whole ZIP file.">Entpacke die ganze ZIP-Datei.</li>
+    <li data-en="Open “OMSI Livery-Editor.exe” in the folder.">Öffne im Ordner „OMSI Livery-Editor.exe“.</li>
+    <li data-en="Pick a bus and get started.">Wähle einen Bus und leg los.</li>
+  </ol>
+  <p class="note" data-en="Windows may warn you on first start because the app is not signed. Click “More info”, then “Run anyway”, but only if you downloaded it from here.">Beim ersten Start kann Windows warnen, weil die App keine Signatur hat. Klick dann auf „Weitere Informationen“ und „Trotzdem ausführen“, aber nur, wenn du sie von hier geladen hast.</p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>Made by Armen in Essen, Germany</p>
+  <p data-en="Unofficial fan tool, not affiliated with the makers of OMSI 2. Please respect the bus creators' rules when sharing.">Inoffizielles Fan-Tool, nicht von den Machern von OMSI 2. Beachte beim Teilen die Regeln der Bus-Ersteller.</p>
+</footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+<script src="season.js"></script>
+</body>
+</html>

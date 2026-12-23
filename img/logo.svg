@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs><clipPath id="b"><rect x="58" y="44" width="140" height="156" rx="24"/></clipPath></defs>
+<rect width="256" height="256" rx="56" fill="#2874c4"/>
+<rect x="36" y="92" width="16" height="44" rx="8" fill="#17212a"/><rect x="204" y="92" width="16" height="44" rx="8" fill="#17212a"/>
+<rect x="74" y="186" width="28" height="32" rx="9" fill="#17212a"/><rect x="154" y="186" width="28" height="32" rx="9" fill="#17212a"/>
+<g clip-path="url(#b)"><rect x="58" y="44" width="140" height="156" fill="#fff"/><path d="M58 200V172L198 122V200z" fill="#ffb01f"/><path d="M58 164L198 114V104L58 154z" fill="#ffb01f"/>
+<rect x="70" y="84" width="116" height="60" rx="10" fill="#17212a"/></g>
+<rect x="78" y="56" width="100" height="18" rx="6" fill="#17212a"/><path d="M88 65h36M132 65h36" stroke="#ffb01f" stroke-width="7" stroke-linecap="round"/>
+<circle cx="84" cy="174" r="9" fill="#fff" stroke="#17212a" stroke-width="5"/><circle cx="172" cy="174" r="9" fill="#fff" stroke="#17212a" stroke-width="5"/>
+</svg>
